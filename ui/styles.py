@@ -488,10 +488,20 @@ html, body, [class*="css"] {
 }
 
 /* ── Hero Section ── */
-.hero-section {
-    text-align: center;
+.hero-section,
+.stMarkdown .hero-section {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    justify-content: center !important;
+    text-align: center !important;
+    width: 100% !important;
     padding: 3rem 2rem 4rem;
     position: relative;
+}
+
+.hero-section * {
+    text-align: center !important;
 }
 
 .hero-glow {
@@ -505,21 +515,28 @@ html, body, [class*="css"] {
     pointer-events: none;
 }
 
-.hero-title-xl {
+.hero-title-xl,
+.stMarkdown .hero-title-xl {
     font-family: var(--font-display);
     font-size: clamp(2.5rem, 5vw, 3.75rem);
     font-weight: 800;
     line-height: 1.1;
     margin-bottom: 1rem;
     letter-spacing: -0.03em;
+    text-align: center !important;
+    width: 100% !important;
 }
 
-.hero-desc {
+.hero-desc,
+.stMarkdown .hero-desc {
     font-size: 1.05rem;
     color: var(--text-secondary);
     max-width: 520px;
     margin: 0 auto 2.5rem;
     line-height: 1.7;
+    text-align: center !important;
+    display: block !important;
+    width: 100% !important;
 }
 
 .feature-grid {
@@ -913,6 +930,11 @@ hr {
 /* Hide default streamlit nav buttons styling in our layout */
 div[data-testid="column"] .stButton > button {
     width: 100%;
+}
+
+/* Force hero centering through Streamlit containers */
+[data-testid="stMarkdownContainer"] {
+    text-align: center !important;
 }
 
 .nav-btn-hidden label { display: none; }

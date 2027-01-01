@@ -5,16 +5,10 @@ import streamlit as st
 
 def render() -> None:
     st.markdown(
-        """
-<div class="hero-section">
-    <div class="hero-glow"></div>
-    <div class="hero-title-xl">
-        Transform Meetings into<br><span class="gradient-text">Actionable Intelligence</span>
-    </div>
-    <p class="hero-desc">
-        Upload a video or paste a YouTube link. Nexus AI transcribes, summarizes,
-        extracts insights, and lets you chat with your content — all in one workspace.
-    </p>
+        """<div style="width:60%;margin:0 auto;padding:3rem 2rem 4rem;position:relative;text-align:center">
+<div class="hero-glow"></div>
+<div style="font-family:var(--font-display);font-size:clamp(2.5rem,5vw,3.75rem);font-weight:800;line-height:1.1;margin-bottom:1rem;letter-spacing:-0.03em;text-align:center">Transform Meetings into<br><span class="gradient-text">Actionable Intelligence</span></div>
+<p style="font-size:1.05rem;color:var(--text-secondary);max-width:520px;margin:0 auto 2.5rem;line-height:1.7;text-align:center">Upload a video or paste a YouTube link. Nexus AI transcribes, summarizes, extracts insights, and lets you chat with your content — all in one workspace.</p>
 </div>""",
         unsafe_allow_html=True,
     )
